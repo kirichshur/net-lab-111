@@ -21,7 +21,6 @@ net-lab-111/
 │   ├── ROADMAP.md
 │   ├── COURSE_STATE.md
 │   ├── LEARNING_LOG.md
-│   ├── subnet-plan.md
 │   └── templates/
 │       ├── MODULE_TEMPLATE.md
 │       └── LAB_TEMPLATE.md
