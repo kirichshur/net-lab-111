@@ -1,40 +1,47 @@
-# Recon Toolkit
+# Cybersecurity Learning Lab
 
-An educational project for learning network reconnaissance, IP addressing, and Python-based network tooling.
+Учебный репозиторий для последовательного изучения кибербезопасности и разработки **Recon Toolkit**.
 
-## Project Overview
+Здесь хранятся программа обучения, правила преподавания, текущее состояние курса, журнал занятий, лабораторные материалы и документация инженерного проекта.
 
-**Recon Toolkit** is a hands-on cybersecurity learning project focused on the reconnaissance phase of security testing.
+## С чего начать
 
-The project is developed step by step. It combines networking exercises, fictional device configurations, theory notes, and small scripts to help explain how information gathering works and why it matters to both defenders and security testers.
+1. [MASTER_PROMPT.md](docs/MASTER_PROMPT.md) — обязательные правила работы преподавателя и ученика.
+2. [COURSE_STATE.md](docs/COURSE_STATE.md) — актуальная точка обучения и ближайшая задача.
+3. [ROADMAP.md](docs/ROADMAP.md) — программа Foundation → Junior → Middle → Senior.
+4. [LEARNING_LOG.md](docs/LEARNING_LOG.md) — история подтверждённого прогресса и решений.
 
-## Disclaimer
-
-This repository is intended for **educational purposes only**.
-
-- All IP addresses, network ranges, domain names, configurations, and example data are fictional.
-- Exercises are designed for an isolated, fictional lab environment.
-- Do not use project tools against systems or networks unless you have explicit authorization.
-
-## Project Structure
+## Структура
 
 ```text
 net-lab-111/
-├── README.md              # Project overview and guide
-├── docs/                  # Documentation and theory notes
-├── configs/               # Fictional lab device configurations
-└── tools/                 # Helper scripts and utilities
+├── README.md
+├── docs/
+│   ├── MASTER_PROMPT.md
+│   ├── ROADMAP.md
+│   ├── COURSE_STATE.md
+│   ├── LEARNING_LOG.md
+│   ├── subnet-plan.md
+│   └── templates/
+│       ├── MODULE_TEMPLATE.md
+│       └── LAB_TEMPLATE.md
+├── configs/
+└── tools/
 ```
 
-## Learning Objectives
+## Учебные проекты
 
-By working through this project, you will develop skills in the following areas:
+- **Cybersecurity Enterprise Lab** — сквозная учебная инфраструктура, на которой постепенно связываются темы сетей, операционных систем, веб-безопасности, мониторинга, атак и защиты.
+- **Recon Toolkit** — инженерный Python-проект, который развивается по мере освоения соответствующих тем. Преподаватель объясняет архитектуру и проверяет код, но не подменяет самостоятельную разработку ученика.
 
-1. **IP addressing and subnetting** — understand CIDR notation, calculate address ranges, and plan fictional network segments.
-2. **Reconnaissance fundamentals** — distinguish passive and active information gathering and understand the role of reconnaissance in security testing.
-3. **Python for network tasks** — learn to build and organize small scripts for networking exercises.
-4. **Network analysis and documentation** — interpret lab results, examine example configurations, and record findings clearly.
+## Принципы работы
 
-## Project Status
+- Обучение идёт последовательно, от фундаментальных понятий к сложным.
+- Преподаватель сначала объясняет материал, затем проверяет его понимание.
+- Ученик не должен угадывать ответы на вопросы о ещё не изученной теме.
+- Переход к следующему подмодулю происходит только после выполнения критериев закрытия.
+- Все адреса, сети, домены, конфигурации и данные в учебных сценариях вымышленные. Практика выполняется только в изолированной учебной среде или при явном разрешении.
 
-The toolkit is being built incrementally as part of a structured learning process. The documentation and exercises will evolve as new topics are completed.
+## Актуальный статус
+
+Смотри [COURSE_STATE.md](docs/COURSE_STATE.md). При расхождении старых заметок с этим файлом ориентируйся на наиболее позднее подтверждённое состояние.
