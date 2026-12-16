@@ -66,28 +66,52 @@ CVE; CVSS; происхождение уязвимостей; публичные
 
 # Middle — уровень 2
 
-Подробная декомпозиция будет подготовлена и согласована до начала уровня. Согласованные направления:
+Подробная декомпозиция будет подготовлена и согласована до начала уровня. Сохраняются следующие предварительные направления:
 
-- **2.1. Active Directory**
-- **2.2. Методологии пентеста**
-- **2.3. SOC**
-- **2.4. Форензика**
-- **2.5. Malware Analysis**
-- **2.6. AppSec**
-- **2.7. Threat Modeling**
+## 2.1. Active Directory
+Domain Architecture; Users and Groups; Kerberos; LDAP; Group Policy; Attack Paths; BloodHound; Detection and Defense.
+
+## 2.2. Методологии пентеста
+PTES; MITRE ATT&CK; Scope; Rules of Engagement; Reconnaissance; Exploitation; Reporting.
+
+## 2.3. SOC
+SIEM; Splunk; ELK; Log Collection; Alert Triage; Incident Response; Playbooks; Case Management.
+
+## 2.4. Форензика
+Disk Imaging; Windows Artifacts; Linux Artifacts; Timeline Analysis; Memory Forensics; Evidence Handling.
+
+## 2.5. Malware Analysis
+Static Analysis; Dynamic Analysis; Sandboxes; Debugging; Obfuscation; Malware Behavior.
+
+## 2.6. AppSec
+Secure SDLC; SAST; DAST; SCA; Containers; Cloud Security.
+
+## 2.7. Threat Modeling
+STRIDE; Attack Trees; Cyber Kill Chain; Threat Analysis.
 
 ---
 
 # Senior — уровень 3
 
-Подробная декомпозиция будет подготовлена и согласована до начала уровня. Согласованные направления:
+Предварительная программа; подробная декомпозиция будет подготовлена и согласована до начала уровня.
 
-- **3.1. Red Team / Blue Team / Purple Team**
-- **3.2. Бинарный анализ**
-- **3.3. DFIR**
-- **3.4. Архитектура безопасности**
-- **3.5. GRC**
-- **3.6. Карьера**
+## 3.1. Red Team / Blue Team / Purple Team
+Предварительно — 5 подмодулей.
+
+## 3.2. Бинарный анализ
+Предварительно — 8 подмодулей: x64 Assembly; Memory; Debugging; Reverse Engineering; Exploit Development; Binary Mitigations.
+
+## 3.3. DFIR
+Предварительно — 6 подмодулей: Incident Handling; Evidence Collection; Investigation; Timeline; Root Cause; Reporting.
+
+## 3.4. Архитектура безопасности
+Предварительно — 5 подмодулей: Zero Trust; Network Segmentation; IAM; Security Architecture; Defense in Depth.
+
+## 3.5. GRC
+Предварительно — 3 подмодуля: Governance; Risk Management; Compliance.
+
+## 3.6. Карьера
+Предварительно — 5 подмодулей: Portfolio; CTF; Certifications; Technical Interviews; Career Development.
 
 ---
 
